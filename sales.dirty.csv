@@ -1,0 +1,8 @@
+sale_id,product_id,quantity,total_amount,sale_date,customer_email
+S001,P101 ,2,51.98,15/01/2026,john.doe@example.com
+S002,P102,1,89.5,01/16/2026,JANE.SMITH@DOMAIN.COM
+S003,P999,5,100,17/01/2026,bob@test.org
+S004,P103,-1,-12,18/01/2026,alice [at] domain.com
+S005,P104,1,249.99,19-Jan-26,charlie@example.com
+S005,P104,1,249.99,19-Jan-26,charlie@example.com
+S006,P105,,35,20/01/2026,invalid-email

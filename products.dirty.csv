@@ -1,0 +1,9 @@
+product_idcategory,product_name,category,price,stock_qty
+P101 ,Wireless Mouse,Electronics,$25.99,150
+P102,MECHANICAL KEYBOARD,electronics,89.5,45
+P103,USB-C Cable,Electronics,"$12,00",200
+P104,Ergonomic Chair,Furniture,249.99,N/A
+P105,Desk Lamp,Home & Office,35,120
+P105,Desk Lamp,Home & Office,35,120
+P106,Noise Canceling Headphones,Electronics,INVALID,85
+P107,Monitor 27-inch,ELECTRONICS,$199.99,
